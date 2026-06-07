@@ -1,0 +1,11 @@
+npx nest g module auth
+npx nest g service auth
+npx nest g controller auth
+npx nest g module users
+npx nest g service users
+npx nest g module salons
+npx nest g service salons
+npx nest g controller salons
+npx nest g module bookings
+npx nest g service bookings
+npx nest g controller bookings
